@@ -1,0 +1,142 @@
+[Intro | Engine Idle | Neon Hum | Slow]
+
+[Female Vocal | Breathy | Slow]
+Sixty-nine...
+strawberry red...
+three-ninety under the hood...
+mmm...
+
+[Female Vocal | Preppy | Sassy]
+Whose is it?
+
+[Male Vocal | Spoken | Cocky]
+Mine.
+
+[Female Vocal | Whisper]
+(Not for long.)
+
+[Male Vocal | Spoken | Cocky]
+Name's Colt.
+
+[Female Vocal | Breathy | Slow]
+Colt... mmm... I'll break you in.
+
+[Male Vocal | Spoken]
+And you?
+
+[Female Vocal | Preppy | Sassy]
+Reign.
+
+[Male Vocal | Spoken | Grinning]
+Like the weather?
+
+[Female Vocal | Breathy | Slow]
+Like the queen.
+
+[Groove Riff | Industrial Stomp | Heavy Drums]
+
+[Male Vocal | Rock Rap | Cocky]
+Hot asphalt, high octane, summer stuck to my skin,
+she slid out of the neon like she's sliding right in,
+strawberry hair hanging down to her waist,
+walked a slow lap round my car like she's taking a taste,
+ran a nail down the paint from the fender to the door,
+never looked at me once... never wanted something more.
+
+[Female Vocal | Preppy | Flirty]
+Nice curves.
+
+[Male Vocal | Spoken | Grinning]
+Thanks.
+
+[Female Vocal | Preppy | Flirty]
+I was talking to her.
+Pop the hood, baby... let's see what you're working with.
+
+[Male Vocal | Rock Rap | Groove | Building]
+She leaned in low and she bit her lip,
+checked my dipstick slow with her fingertip,
+wiped it off on the hem of her dress,
+said "you're running hot"... baby, I'm a mess,
+said "V-eight?"... I said "three-ninety, straight,"
+she said "big engine... let's see how you handle the weight."
+
+[Female Vocal | Preppy | Sassy]
+Hand me the reins, Colt.
+
+[Male Vocal | Spoken]
+You're not driving.
+
+[Female Vocal | Breathy | Slow]
+...Not yet.
+
+[Beat Drop | Engine Rev | Full Band | Fast]
+
+[Male Vocal | Rock Rap | Fast | Double Kick]
+Zero to sixty-nine and the town in the mirror,
+she slid across the bench seat... every mile getting nearer,
+radio screaming and her bare feet on the dash,
+one hand on my stick... and the other on my cash,
+white lines flying, I'm burning the tread,
+she's painting her lips in the same strawberry red.
+
+[Chorus | Male Vocal | Belted Rock | Heavy Drums]
+She marked me... like lipstick on a collar,
+she marked me... every mile, every dollar,
+I'm a marked man and I'm loving the scar,
+she never wanted the man... she wanted the car!
+
+[Drums Out | Strings | Slow Motion]
+
+[Female Vocal | Breathy | Very Slow]
+Top's down, baby...
+so's mine.
+
+[Male Vocal | Spoken | Stunned]
+She pulled her shirt up over her head...
+and gave it to the wind.
+
+[Male Vocal | Belted | Slow | Raw]
+Top down... top off... nothing on but the night,
+high beams on the highway... and a pair on my right,
+strawberry hair on a strawberry ride... no way that's chance,
+I'm doing ninety in a fifty... with my heart in my pants.
+
+[Female Vocal | Preppy | Sassy | Half-Time]
+Redhead in a red car... seeing red yet, baby?
+Red-hot, red-handed, red light... run it,
+red line, red flags... honey, I'm made of 'em,
+and by the end of the night... you'll be in the red.
+
+[Male Vocal | Rapid Rap | Screamed | Double-Time | Heavy Drums]
+(Ah-ah-ah-ah!)
+She climbs in my lap... says "keep it straight,"
+grinding on the gas... baby... accelerate,
+then she slides off slow... says "not yet... wait,"
+white-knuckle on the wheel and I can't take the wait!
+(Ah-ah-ah-ah!)
+
+[Female Vocal | Preppy | Sassy | Half-Time]
+Rule one... let him catch you.
+Rule two... let him chase you.
+Rule three... never let him finish.
+Rule four... make him pay for the gas.
+
+[Chorus | Male Vocal | Belted Rock | Heavy Drums | Full Band]
+She marked me... like lipstick on a collar,
+she marked me... every mile, every dollar,
+I'm a marked man and I'm loving the scar,
+she never wanted the man... she wanted the car!
+
+[Male Vocal | Spoken | Breathless]
+What do you want from me?
+
+[Female Vocal | Breathy | Slow]
+Everything... fully loaded.
+
+[Lullaby | Female Vocal | Soft | Music Box | Very Slow]
+Sixty-nine... strawberry red...
+and the fool... came standard.
+
+[Hard Stop]
+[End]
